@@ -97,14 +97,6 @@ function GroupScheduleContent() {
   const groups: GroupLesson[] = useMemo(() => [
     // ---------------- 화요일 (day: 1) ----------------
     {
-      id: 'tue-14',
-      title: '중급 회화',
-      level: '중급',
-      maxMembers: 4,
-      currentMembers: 2,
-      schedule: [{ day: 1, start: '14:00', end: '15:00' }],
-    },
-    {
       id: 'tue-18',
       title: '중급 회화',
       level: '중급',
@@ -131,28 +123,12 @@ function GroupScheduleContent() {
 
     // ---------------- 수요일 (day: 2) ----------------
     {
-      id: 'wed-10',
-      title: '중급 회화',
-      level: '중급',
-      maxMembers: 4,
-      currentMembers: 0,
-      schedule: [{ day: 2, start: '10:00', end: '11:00' }],
-    },
-    {
       id: 'wed-11',
       title: '기초 문법',
       level: '기초',
       maxMembers: 4,
       currentMembers: 2,
       schedule: [{ day: 2, start: '11:00', end: '12:00' }],
-    },
-      {
-      id: 'wed-15',
-      title: '초급 회화',
-      level: '초급',
-      maxMembers: 4,
-      currentMembers: 0,
-      schedule: [{ day: 2, start: '15:00', end: '16:00' }],
     },
     {
       id: 'wed-19',
@@ -172,22 +148,6 @@ function GroupScheduleContent() {
     },
 
     // ---------------- 금요일 (day: 4) ----------------
-    {
-      id: 'fri-11',
-      title: '초급 회화',
-      level: '초급',
-      maxMembers: 4,
-      currentMembers: 0,
-      schedule: [{ day: 4, start: '11:00', end: '12:00' }],
-    },
-    {
-      id: 'fri-17',
-      title: '초급 회화',
-      level: '초급',
-      maxMembers: 4,
-      currentMembers: 0,
-      schedule: [{ day: 4, start: '17:00', end: '18:00' }],
-    },
     {
       id: 'fri-18',
       title: '중급 회화',
